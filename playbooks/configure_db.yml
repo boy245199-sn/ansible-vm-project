@@ -1,0 +1,5 @@
+- name: Configure DB Server
+  hosts: vm_db
+  become: yes
+  roles:
+    - db
